@@ -8,7 +8,7 @@ This project demonstrates how to build a serverless data pipeline that automatic
 
 ## Architecture
 
-!["C:\Users\Nainesh19072005\OneDrive\Pictures\Screenshots\Banking_Data_pipeline.png"]
+![Banking Data Pipeline Architecture](architecture/Banking_Data_pipeline.png)
 
 **Pipeline Flow:**
 
